@@ -1,0 +1,25 @@
+Replace a preview by overwriting the corresponding 1280x800 WebP file. Update the concept label if using a real screenshot.
+pdf-editor.webp
+edms.webp
+universal-editor.webp
+cadview-pro.webp
+mdr-register.webp
+vdr-register.webp
+isometric-index.webp
+document-dashboard.webp
+cynora-furnishing-store.webp
+quotation-manager.webp
+pipeline-progress.webp
+welding-register.webp
+material-tracker.webp
+boq-calculator.webp
+site-dpr-app.webp
+attendance.webp
+delivery-app.webp
+online-store.webp
+pos-billing.webp
+crm.webp
+inventory.webp
+hr-payroll.webp
+invoice-maker.webp
+task-manager.webp

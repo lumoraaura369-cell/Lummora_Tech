@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Portfolio | Lummora Tech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore ten software projects and fourteen solutions for engineering, document control, commerce and business."
+    />
+    <meta name="theme-color" content="#070e13" />
+    <link rel="icon" href="emblem.png" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="manrope.woff2"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="portfolio">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav>
+        <a class="brand notranslate" href="index.html"
+          ><img src="emblem.png" width="38" height="42" alt="" />Lummora<span
+            >Tech</span
+          ></a
+        >
+        <div id="links">
+          <a href="index.html">Home</a><a href="services.html">Services</a
+          ><a href="portfolio.html" class="on" aria-current="page">Portfolio</a
+          ><a href="process.html">Process</a><a href="pricing.html">Pricing</a
+          ><a href="contact.html">Contact</a>
+        </div>
+        <div class="tools notranslate">
+          <select id="lang" aria-label="Language">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी</option>
+            <option value="gu">ગુજરાતી</option>
+            <option value="mr">मराठी</option>
+            <option value="bn">বাংলা</option>
+            <option value="ta">தமிழ்</option>
+            <option value="te">తెలుగు</option>
+            <option value="kn">ಕನ್ನಡ</option>
+            <option value="ml">മലയാളം</option>
+            <option value="pa">ਪੰਜਾਬੀ</option>
+            <option value="or">ଓଡ଼ିଆ</option>
+            <option value="as">অসমীয়া</option>
+            <option value="ur">اردو</option>
+            <option value="sa">संस्कृतम्</option>
+            <option value="ne">नेपाली</option>
+            <option value="sd">سنڌي</option>
+            <option value="ar">العربية</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="es">Español</option>
+            <option value="pt">Português</option>
+            <option value="it">Italiano</option>
+            <option value="ru">Русский</option>
+            <option value="zh-CN">中文</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="tr">Türkçe</option>
+            <option value="fa">فارسی</option>
+            <option value="id">Bahasa Indonesia</option>
+            <option value="th">ไทย</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="nl">Nederlands</option>
+            <option value="sw">Kiswahili</option></select
+          ><button id="menu" aria-expanded="false" aria-controls="links">
+            Menu
+          </button>
+        </div>
+        <div id="gt" hidden></div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div>
+          <small>Lummora Tech &nbsp; / &nbsp; Portfolio</small>
+          <h1>Projects & solutions</h1>
+          <p>
+            Explore 10 projects and 14 solutions we can build for your team.
+            Images show design concepts.
+          </p>
+        </div>
+      </section>
+      <section>
+        <div class="filters">
+          <input
+            type="search"
+            id="search"
+            aria-label="Search portfolio"
+            placeholder="Search by name or feature"
+          /><select id="kind" aria-label="Work type">
+            <option value="">All work</option>
+            <option value="Project">Projects (10)</option>
+            <option value="Solution">Solutions (14)</option>
+          </select>
+        </div>
+        <div id="chips">
+          <button aria-pressed="true">All</button
+          ><button aria-pressed="false">Documents</button
+          ><button aria-pressed="false">Engineering</button
+          ><button aria-pressed="false">Commerce</button
+          ><button aria-pressed="false">Business</button
+          ><button aria-pressed="false">Mobile</button>
+        </div>
+        <p id="results" role="status">24 results</p>
+        <div class="grid" id="shots">
+          <article
+            class="card shot"
+            data-kind="Project"
+            data-cat="Documents"
+            data-id="pdf-editor"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/pdf-editor.webp"
+              alt="Lummora PDF Editor concept preview"
+            />
+            <div>
+              <small>Project &nbsp; / &nbsp; Documents</small>
+              <h3>
+                <button class="view notranslate">
+                  PDF Editor<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>View, edit, merge and sign PDF files.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Project"
+            data-cat="Documents"
+            data-id="edms"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/edms.webp"
+              alt="Lummora EDMS concept preview"
+            />
+            <div>
+              <small>Project &nbsp; / &nbsp; Documents</small>
+              <h3>
+                <button class="view notranslate">
+                  EDMS<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>
+                Document control with revisions, approvals and transmittals.
+              </p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Project"
+            data-cat="Documents"
+            data-id="universal-editor"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/universal-editor.webp"
+              alt="Lummora Universal Editor concept preview"
+            />
+            <div>
+              <small>Project &nbsp; / &nbsp; Documents</small>
+              <h3>
+                <button class="view notranslate">
+                  Universal Editor<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Open and edit many file formats in one place.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Project"
+            data-cat="Engineering"
+            data-id="cadview-pro"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/cadview-pro.webp"
+              alt="Lummora CADView Pro concept preview"
+            />
+            <div>
+              <small>Project &nbsp; / &nbsp; Engineering</small>
+              <h3>
+                <button class="view notranslate">
+                  CADView Pro<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>CAD drawing viewer and editor with layers.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Project"
+            data-cat="Engineering"
+            data-id="mdr-register"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/mdr-register.webp"
+              alt="Lummora MDR Register concept preview"
+            />
+            <div>
+              <small>Project &nbsp; / &nbsp; Engineering</small>
+              <h3>
+                <button class="view notranslate">
+                  MDR Register<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Master document register with numbering and review codes.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Project"
+            data-cat="Engineering"
+            data-id="vdr-register"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/vdr-register.webp"
+              alt="Lummora VDR Register concept preview"
+            />
+            <div>
+              <small>Project &nbsp; / &nbsp; Engineering</small>
+              <h3>
+                <button class="view notranslate">
+                  VDR Register<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Vendor document register with submission rounds.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Project"
+            data-cat="Engineering"
+            data-id="isometric-index"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/isometric-index.webp"
+              alt="Lummora Isometric Index concept preview"
+            />
+            <div>
+              <small>Project &nbsp; / &nbsp; Engineering</small>
+              <h3>
+                <button class="view notranslate">
+                  Isometric Index<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Piping isometric index grouped by service with a dashboard.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Project"
+            data-cat="Engineering"
+            data-id="document-dashboard"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/document-dashboard.webp"
+              alt="Lummora Document Dashboard concept preview"
+            />
+            <div>
+              <small>Project &nbsp; / &nbsp; Engineering</small>
+              <h3>
+                <button class="view notranslate">
+                  Document Dashboard<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Document status KPIs, charts and filters.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Project"
+            data-cat="Commerce"
+            data-id="cynora-furnishing-store"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/cynora-furnishing-store.webp"
+              alt="Cynora Furnishing Store concept preview"
+            />
+            <div>
+              <small>Project &nbsp; / &nbsp; Commerce</small>
+              <h3>
+                <button class="view notranslate">
+                  Cynora Furnishing Store<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Furnishing e-commerce store with product catalogue.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Project"
+            data-cat="Business"
+            data-id="quotation-manager"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/quotation-manager.webp"
+              alt="Lummora Quotation Manager concept preview"
+            />
+            <div>
+              <small>Project &nbsp; / &nbsp; Business</small>
+              <h3>
+                <button class="view notranslate">
+                  Quotation Manager<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Quotations, product images, deals and PDF export.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Engineering"
+            data-id="pipeline-progress"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/pipeline-progress.webp"
+              alt="Lummora Pipeline Progress concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Engineering</small>
+              <h3>
+                <button class="view notranslate">
+                  Pipeline Progress<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Daily laying, welding and testing progress.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Engineering"
+            data-id="welding-register"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/welding-register.webp"
+              alt="Lummora Welding Register concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Engineering</small>
+              <h3>
+                <button class="view notranslate">
+                  Welding Register<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Joint-wise welding and NDT records.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Engineering"
+            data-id="material-tracker"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/material-tracker.webp"
+              alt="Lummora Material Tracker concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Engineering</small>
+              <h3>
+                <button class="view notranslate">
+                  Material Tracker<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Pipe and material receipt, issue and balance.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Engineering"
+            data-id="boq-calculator"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/boq-calculator.webp"
+              alt="Lummora BOQ Calculator concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Engineering</small>
+              <h3>
+                <button class="view notranslate">
+                  BOQ Calculator<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Quantities, rates and cost summaries.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Mobile"
+            data-id="site-dpr-app"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/site-dpr-app.webp"
+              alt="Lummora Site DPR App concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Mobile</small>
+              <h3>
+                <button class="view notranslate">
+                  Site DPR App<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Daily progress reports with site photos.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Mobile"
+            data-id="attendance"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/attendance.webp"
+              alt="Lummora Attendance concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Mobile</small>
+              <h3>
+                <button class="view notranslate">
+                  Attendance<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Staff attendance and leave from the phone.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Mobile"
+            data-id="delivery-app"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/delivery-app.webp"
+              alt="Lummora Delivery App concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Mobile</small>
+              <h3>
+                <button class="view notranslate">
+                  Delivery App<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Orders, tracking and delivery status.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Commerce"
+            data-id="online-store"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/online-store.webp"
+              alt="Lummora Online Store concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Commerce</small>
+              <h3>
+                <button class="view notranslate">
+                  Online Store<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Catalogue, cart, payments and order management.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Business"
+            data-id="pos-billing"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/pos-billing.webp"
+              alt="Lummora POS Billing concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Business</small>
+              <h3>
+                <button class="view notranslate">
+                  POS Billing<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Counter billing, GST invoices and stock.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Business"
+            data-id="crm"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/crm.webp"
+              alt="Lummora CRM concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Business</small>
+              <h3>
+                <button class="view notranslate">
+                  CRM<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Leads, follow-ups and sales pipeline.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Business"
+            data-id="inventory"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/inventory.webp"
+              alt="Lummora Inventory concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Business</small>
+              <h3>
+                <button class="view notranslate">
+                  Inventory<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Stock levels, purchases and alerts.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Business"
+            data-id="hr-payroll"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/hr-payroll.webp"
+              alt="Lummora HR Payroll concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Business</small>
+              <h3>
+                <button class="view notranslate">
+                  HR Payroll<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Employee records, salary and payslips.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Business"
+            data-id="invoice-maker"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/invoice-maker.webp"
+              alt="Lummora Invoice Maker concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Business</small>
+              <h3>
+                <button class="view notranslate">
+                  Invoice Maker<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Professional invoices with PDF download.</p>
+            </div>
+          </article>
+          <article
+            class="card shot"
+            data-kind="Solution"
+            data-cat="Business"
+            data-id="task-manager"
+          >
+            <img
+              loading="lazy"
+              width="1280"
+              height="800"
+              src="projects/task-manager.webp"
+              alt="Lummora Task Manager concept preview"
+            />
+            <div>
+              <small>Solution &nbsp; / &nbsp; Business</small>
+              <h3>
+                <button class="view notranslate">
+                  Task Manager<span aria-hidden="true">→</span>
+                </button>
+              </h3>
+              <p>Tasks, owners, due dates and status.</p>
+            </div>
+          </article>
+        </div>
+        <button id="reset" hidden>Clear filters</button>
+      </section>
+    </main>
+    <aside>
+      <h2>What would you like to build?</h2>
+      <a class="btn" href="contact.html">Discuss your project →</a>
+    </aside>
+    <footer>
+      <a class="brand notranslate" href="index.html"
+        ><img src="emblem.png" width="38" height="42" alt="" />Lummora<span
+          >Tech</span
+        ></a
+      >
+      <div>
+        <a href="https://wa.me/918141473449">WhatsApp →</a> &nbsp;
+        <a href="mailto:lumora.aura369@gmail.com">lumora.aura369@gmail.com</a>
+      </div>
+      <p data-k="footer">© Lummora Engineering Projects Private Limited</p>
+      <a href="#main">Back to top ↑</a>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

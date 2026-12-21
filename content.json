@@ -1,0 +1,80 @@
+{
+  "settings": {
+    "hero": "Your idea, on every screen",
+    "sub": "We design and build websites, mobile apps and desktop software for engineering teams, retailers and growing businesses.",
+    "button": "Start a project",
+    "contact": "WhatsApp and email",
+    "footer": "© Lummora Engineering Projects Private Limited"
+  },
+  "sections": [
+    [
+      "What we build",
+      [
+        [
+          "Website",
+          "Business, portfolio and company websites."
+        ],
+        [
+          "Web app",
+          "Custom software that runs in the browser."
+        ],
+        [
+          "Android APK",
+          "Apps for Android phones."
+        ],
+        [
+          "iOS app",
+          "Apps for iPhone and iPad."
+        ],
+        [
+          "Windows EXE",
+          "Desktop software."
+        ],
+        [
+          "Linux app",
+          "Software for Linux."
+        ],
+        [
+          "E-commerce",
+          "Online stores as both web and mobile apps."
+        ],
+        [
+          "IT projects",
+          "Projects tailored to your needs."
+        ]
+      ]
+    ],
+    [
+      "Terms and conditions",
+      [
+        [
+          "Testing and handover",
+          "The project is built and tested. Handover happens only after the client is satisfied."
+        ],
+        [
+          "Database",
+          "Project data is stored in an SQL database."
+        ],
+        [
+          "Additional charges",
+          "The customer pays for the domain and other technology or third-party services."
+        ]
+      ]
+    ],
+    [
+      "Maintenance",
+      [
+        [
+          "Monthly",
+          "Maintenance every month.",
+          "₹900 / month"
+        ],
+        [
+          "Yearly",
+          "A 12-month plan that saves you ₹1,800.",
+          "₹9,000 / year"
+        ]
+      ]
+    ]
+  ]
+}

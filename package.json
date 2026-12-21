@@ -1,0 +1,1 @@
+{"name": "lummora_tech", "private": true, "engines": {"node": "22.x"}, "scripts": {"start": "node server.js"}, "dependencies": {"pg": "8.13.1", "@google-cloud/cloud-sql-connector": "1.5.0", "google-auth-library": "9.15.0"}}

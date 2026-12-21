@@ -1,0 +1,12 @@
+Lummora Tech | Website launch
+
+Preview on a computer
+Extract this archive, then open public/index.html. For the complete Node version run npm install and npm start with Node 22 in the folder containing package.json. Open http://localhost:3000.
+
+Hosting options
+1. Node hosting or Vercel: use the entire project root. The Node entry is server.js and the start command is npm start. Vercel uses the included api/index.js and vercel.json. Keep public as the web root for static assets.
+2. Static hosting at the domain root: upload only the contents of public into the site web root. Omit admin.html on static hosting. The public pages use their built-in text if /api/content is unavailable. Never expose the source folder or database credentials as a static website.
+3. Optional admin: /admin.html#admin requires the original Cloud SQL setup in README.txt. Use private environment settings, HTTPS and unique credentials. Existing database content can override the default text and pricing.
+
+Before publishing
+Confirm the 140+ figure, contact email, WhatsApp number, fees and terms. The artwork illustrates concepts. Replace with real screenshots as needed. Check all pages on the final domain and test the WhatsApp handoff. The form opens a draft for the visitor to send. Translation uses an external Google service. The former third-party visitor counter is omitted.
